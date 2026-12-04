@@ -1,0 +1,6 @@
+{
+  "name": "Apex House Athletics",
+  "description": "Inter-House Sports Competition Management Platform with configurable scoring engine, live sport-specific scorers, tournament brackets, role-based access control, analytics, and permanent PostgreSQL persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
